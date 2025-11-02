@@ -22,6 +22,10 @@ run: install
 # Explicit stdio alias
 run-stdio: run
 
+# Run FastAPI app exposing HTTP endpoints and SSE at /mcp
+run-sse: install
+	DOTENV_FILE=$(DOTENV_FILE) $(VENV)/bin/uvicorn dream_mcp.http_app:app --host 127.0.0.1 --port 8000 --reload
+
 freeze: install
 	$(PIP) freeze > requirements.lock
 
