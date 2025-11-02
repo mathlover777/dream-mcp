@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Env files (keep example committed)
+.env.*
+!.env.example
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local DB dumps or data
+*.bson
+*.dump
+
